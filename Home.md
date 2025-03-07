@@ -4,7 +4,7 @@ Welcome to the MCV-C5-2025-Team4 wiki!
 
 ## Yolo
 
-2. Dataset Structure
+### Dataset Structure
 The dataset should be organized as follows (for example):
 
 ```
