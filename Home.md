@@ -16,10 +16,15 @@ dataset_yolo/
     ├── train/
     └── val/
 ```
+
 images/train: Training images.
+
 images/val: Validation images.
+
 labels/train: .txt files with annotations for the training images.
+
 labels/val: .txt files with annotations for the validation images.
+
 The .txt files should contain lines in the following format:
 ```
 class_id center_x center_y width height
